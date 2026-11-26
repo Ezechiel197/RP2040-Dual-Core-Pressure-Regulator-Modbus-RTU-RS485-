@@ -76,6 +76,9 @@ Ezechiel Tonkeme
 ---
 
 ## Picture
-<img width="558" height="308" alt="image" src="https://github.com/user-attachments/assets/a8a72efc-9869-435d-bdcc-20ed091d8a7d" />
-<img width="558" height="743" alt="image" src="https://github.com/user-attachments/assets/0a8e0103-8cb7-4057-b6c7-039246bbb8f0" />
+
+<img width="748" height="547" alt="image" src="https://github.com/user-attachments/assets/693487a9-485b-46f0-8837-d14c30e93b7b" />
+<img width="560" height="738" alt="image" src="https://github.com/user-attachments/assets/677983da-f83d-4880-9ecf-843ef98606d5" />
+
+
 
